@@ -99,6 +99,7 @@ button { font: inherit; }
 .project-content > p:not(.project-award) { max-width: 720px; margin: 0; color: #aeb3af; font-size: 12px; line-height: 1.8; }
 .tag-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
 .tag-row span { font-size: 7px; letter-spacing: .07em; padding: 7px 9px; border: 1px solid var(--line); color: #c4c9c4; }
+.project-link { display: inline-block; margin-top: 24px; }
 .project-award { margin: 22px 0 0; font-size: 8px; letter-spacing: .1em; color: var(--accent); }
 .project-award span { color: var(--muted); }
 .project-side { padding-top: 4px; text-align: right; font-size: 7px; line-height: 1.8; letter-spacing: .1em; color: var(--muted); }
